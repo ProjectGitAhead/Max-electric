@@ -1,0 +1,10 @@
+---
+description: Enforce skill-first execution and disciplined workflow for coding tasks.
+alwaysApply: true
+---
+
+# Skill-first workflow
+
+- Check available skills before taking action.
+- Invoke applicable skills before exploration or implementation.
+- Validate changes with concrete runtime evidence before claiming completion.
