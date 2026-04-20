@@ -1,0 +1,15 @@
+{
+  "name": "superpowers",
+  "version": "1.0.0",
+  "description": "Workflow guardrails for skill-first execution and disciplined coding-agent behavior.",
+  "author": {
+    "name": "Cursor Agent"
+  },
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "skills",
+    "agent",
+    "quality"
+  ]
+}
